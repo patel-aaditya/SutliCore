@@ -23,6 +23,18 @@ Optional settings, from the environment or a git-ignored `.env` file (`NAME=valu
 
 The exact request and reply shapes are in [CONTRACT.md](CONTRACT.md).
 
+### Run the benchmark
+
+Git Bash or any bash shell. Use your own values:
+
+```bash
+TAVILY_API_KEY='your-key' ENGINE_CMD='python server.py --port 8787' \
+MODE=practice NAME='Your name' TEAM_NAME='Your team' EMAIL='you@example.com' \
+ENGINE_NAME='SutliCore' bash run-benchmark.sh
+```
+
+`MODE` is `check` (local smoke check, the default), `practice` or `final`. On macOS or Linux, use `python3` in `ENGINE_CMD`.
+
 ### Open-web search
 
 Tavily is asked first, through the key or through `tvly`, which keeps its own sign-in. The engine never logs or stores either one.
