@@ -70,9 +70,6 @@ no graded run has tested it.
 
 How each number was measured, and what still fails, is in [NOTES.md](NOTES.md).
 
-## How it was built
-
-The engine was built with Claude Code: a person set the goals and the rules and started every practice run; Claude Code wrote the code, the tests and these documents.
 
 ## Files
 
